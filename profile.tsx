@@ -1,0 +1,36 @@
+import React, { useState } from 'react';
+import {
+  View,
+  Text,
+  TouchableOpacity,
+  StyleSheet,
+  ScrollView,
+  Switch,
+  Image,
+  Alert,
+  TextInput,
+  Modal,
+  Platform,
+  Clipboard,
+} from 'react-native';
+import { useRouter } from 'expo-router';
+import * as ImagePicker from 'expo-image-picker';
+import { 
+  Moon, 
+  Sun, 
+  LogOut, 
+  Shield,
+  Network,
+  HardDrive,
+  Camera,
+  Trash2,
+  Edit3,
+  X,
+  Users,
+  UserX,
+  MessageCircle,
+  UserMinus,
+  Ban,
+  Info,
+  ChevronDown,
+  ChevronUp,
